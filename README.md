@@ -4,12 +4,15 @@ Counterfactual explanations answer the question: *"What would need to change for
 
 This project, developed as my undergraduate thesis, evaluates [DiCE](https://pypi.org/project/dice-ml/) on datasets with different numbers of features and instances, to uncover its strengths and weaknesses and assess its effectiveness in enhancing decision transparency.
 
-<!--
-## 📊 Key Findings
-- Execution time:
-- Strengths:
-- Limitations:
--->
+
+📊 Key Findings
+
+Comparison between DiCE's random sampling and genetic algorithm methods, on the 29 datasets with non-zero results for both:
+
+Sparser counterfactuals with random sampling: it changed fewer features in 26 of the 29 datasets.
+Size of the difference: the median of the average number of changed features was 2.8 for random sampling and 9.9 for the genetic algorithm.
+Effect of dimensionality: the number of changes tended to grow with the number of features, more strongly for the genetic algorithm (Spearman correlation of 0.81, over 35 datasets) than for random sampling (0.54, over 33 datasets).
+
 
 ## 🔬 How It Works
 1. A `RandomForestClassifier` is trained on the selected dataset
